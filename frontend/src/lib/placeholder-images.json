@@ -1,0 +1,112 @@
+{
+  "placeholderImages": [
+    {
+      "id": "user1",
+      "description": "Profile picture for Sarah Kenning",
+      "imageUrl": "https://picsum.photos/seed/user1/200/200",
+      "imageHint": "woman portrait"
+    },
+    {
+      "id": "user2",
+      "description": "Profile picture for Michael Johnson",
+      "imageUrl": "https://picsum.photos/seed/user2/200/200",
+      "imageHint": "man portrait"
+    },
+    {
+      "id": "user3",
+      "description": "Profile picture for Emily White",
+      "imageUrl": "https://picsum.photos/seed/user3/200/200",
+      "imageHint": "woman face"
+    },
+    {
+      "id": "user4",
+      "description": "Profile picture for David Green",
+      "imageUrl": "https://picsum.photos/seed/user4/200/200",
+      "imageHint": "man face"
+    },
+    {
+      "id": "user5",
+      "description": "Profile picture for Jessica Brown",
+      "imageUrl": "https://picsum.photos/seed/user5/200/200",
+      "imageHint": "woman smiling"
+    },
+    {
+      "id": "user6",
+      "description": "Profile picture for James Wilson",
+      "imageUrl": "https://picsum.photos/seed/user6/200/200",
+      "imageHint": "man smiling"
+    },
+    {
+      "id": "user7",
+      "description": "Profile picture for Olivia Martinez",
+      "imageUrl": "https://picsum.photos/seed/user7/200/200",
+      "imageHint": "woman professional"
+    },
+    {
+      "id": "user8",
+      "description": "Profile picture for Liam Garcia",
+      "imageUrl": "https://picsum.photos/seed/user8/200/200",
+      "imageHint": "man professional"
+    },
+    {
+      "id": "user9",
+      "description": "Profile picture for Sophia Rodriguez",
+      "imageUrl": "https://picsum.photos/seed/user9/200/200",
+      "imageHint": "woman professional"
+    },
+    {
+      "id": "user10",
+      "description": "Profile picture for Noah Hernandez",
+      "imageUrl": "https://picsum.photos/seed/user10/200/200",
+      "imageHint": "man glasses"
+    },
+    {
+      "id": "proj1",
+      "description": "Image for E-commerce Website project",
+      "imageUrl": "https://picsum.photos/seed/proj1/600/400",
+      "imageHint": "website ecommerce"
+    },
+    {
+      "id": "proj2",
+      "description": "Image for Mobile App UI/UX Design project",
+      "imageUrl": "https://picsum.photos/seed/proj2/600/400",
+      "imageHint": "fitness app"
+    },
+    {
+      "id": "proj3",
+      "description": "Image for Develop a REST API project",
+      "imageUrl": "https://picsum.photos/seed/proj3/600/400",
+      "imageHint": "code api"
+    },
+    {
+      "id": "proj4",
+      "description": "Image for Content Writer for a Tech Blog project",
+      "imageUrl": "https://picsum.photos/seed/proj4/600/400",
+      "imageHint": "writing blog"
+    },
+    {
+      "id": "proj5",
+      "description": "Image for Build a Real-time Chat Application project",
+      "imageUrl": "https://picsum.photos/seed/proj5/600/400",
+      "imageHint": "chat application"
+    },
+    {
+      "id": "proj6",
+      "description": "Image for GraphQL API for a Mobile App project",
+      "imageUrl": "https://picsum.photos/seed/proj6/600/400",
+      "imageHint": "graphql api"
+    },
+    {
+      "id": "proj7",
+      "description": "Image for Dashboard UI with Vue.js and Vuetify project",
+      "imageUrl": "https://picsum.photos/seed/proj7/600/400",
+      "imageHint": "dashboard ui"
+    },
+    {
+      "id": "proj8",
+      "description": "Image for Setup CI/CD Pipeline for a Next.js App project",
+      "imageUrl": "https://picsum.photos/seed/proj8/600/400",
+      "imageHint": "devops pipeline"
+    }
+  ]
+}
